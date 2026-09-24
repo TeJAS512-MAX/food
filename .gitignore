@@ -1,0 +1,50 @@
+# Virtual environment
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment variables (sensitive data)
+.env
+!.env.example
+
+# Data (large, downloaded separately)
+data/raw/
+data/processed/
+*.zip
+*.tar.gz
+
+# Model checkpoints and large files
+models/*.pt
+models/*.pth
+models/*.ckpt
+*.h5
+
+# PyTorch lightning logs
+lightning_logs/
+runs/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs
+results/
+*.png
+*.jpg
+outputs/
+logs/

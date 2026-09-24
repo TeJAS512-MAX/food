@@ -1,0 +1,18 @@
+{
+  "seed": 99,
+  "image_size": 128,
+  "requested_per_class": 500,
+  "source": "data\\raw\\real_vs_fake\\real-vs-fake\\test",
+  "classes": {
+    "real": 500,
+    "fake": 500
+  },
+  "skipped": {
+    "real": {
+      "no_face": 25
+    },
+    "fake": {
+      "no_face": 2
+    }
+  }
+}

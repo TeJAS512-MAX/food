@@ -1,0 +1,41 @@
+# Deepfake Image Detection System — CPU-Only Dependencies
+# Python 3.10+ required
+
+# Install the three PyTorch packages first from the CPU-only index:
+# py -3.11 -m pip install torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+# Then install this file normally so the remaining packages come from PyPI.
+
+# Deep Learning — CPU-only PyTorch (installed with the command above)
+# torch==2.9.1
+# torchvision==0.24.1
+# torchaudio==2.9.1
+
+# Image processing and face detection
+opencv-python==4.10.0.84
+Pillow==10.1.0
+
+# Explainability
+grad-cam==1.4.8
+numpy==1.26.4
+
+# Evaluation metrics
+scikit-learn==1.3.2
+
+# Visualization
+matplotlib==3.8.4
+seaborn==0.13.0
+
+# Web Framework
+fastapi==0.104.1
+uvicorn==0.24.0
+httpx==0.25.1
+python-multipart==0.0.6
+
+# Database
+pymongo==4.6.0
+python-dotenv==1.0.0
+
+# Utilities
+kaggle==1.6.17
+tqdm==4.66.1
+requests==2.31.0

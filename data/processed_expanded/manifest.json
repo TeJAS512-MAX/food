@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "image_size": 128,
+  "requested_per_class": 4000,
+  "actual_per_class": 4000,
+  "classes": {
+    "real": {
+      "train": 2800,
+      "val": 600,
+      "test": 600
+    },
+    "fake": {
+      "train": 2800,
+      "val": 600,
+      "test": 600
+    }
+  },
+  "skipped": {
+    "real": {
+      "no_face": 235
+    },
+    "fake": {
+      "no_face": 27
+    }
+  }
+}
